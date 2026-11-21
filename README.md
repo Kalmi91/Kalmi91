@@ -14,7 +14,7 @@ Three years at Nokia (Budapest) verifying a cloud-native 5G core: owner of relea
 | [playwright-demo](https://github.com/Kalmi91/playwright-demo) | Playwright E2E tests: Page Object Model, fixtures, stored auth state, CI |
 | [gitops-demo](https://github.com/Kalmi91/gitops-demo) | GitOps delivery: CI builds the image, ArgoCD syncs the cluster from Git |
 | [infra-lab](https://github.com/Kalmi91/infra-lab) | Local cloud lab: Terraform, Kubernetes, Prometheus / Grafana, k6 load tests |
-| [kimacha](https://github.com/Kalmi91/kimacha) | Spaced-repetition language app (Expo / React Native / TypeScript) with data-quality CI gates |
+| [kimacha](https://github.com/Kalmi91/kimacha) | Spaced-repetition language app (Expo / React Native / TypeScript) with data-quality CI gates · [website](https://kimacha-site.kichata.workers.dev/) |
 
 ## Contact
 
